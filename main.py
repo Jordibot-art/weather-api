@@ -1,3 +1,4 @@
+#THIS IS AN EXAMPLE OF GITHUB PULL AND MERGE
 from fastapi import FastAPI, Request, Query
 from fastapi.responses import HTMLResponse
 from fastapi.templating import Jinja2Templates
